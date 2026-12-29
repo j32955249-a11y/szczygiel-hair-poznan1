@@ -4,18 +4,14 @@ export default {
   theme: {
     extend: {
       colors: {
-        cream: '#F7F5F2',
-        espresso: '#1E1D1B',
-        olive: {
-          DEFAULT: '#6E6A5E',
-          dark: '#4A4740',
-          light: '#8A8578',
-        },
-        linen: '#E5E0D8',
+        cream: '#FAF9F6',     // czysta, ciepła biel (tło strony)
+        sand: '#EAE4D7',      // beż ze ścian (sekcje alternatywne / karty)
+        espresso: '#161616',  // matowa czerń / antracyt (sufit, fotele, tekst)
+        olive: '#3B523B',     // elegancka zieleń roślinna (akcenty, hover, ikony)
       },
       fontFamily: {
-        serif: ['"DM Serif Display"', 'Georgia', 'serif'],
-        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+        serif: ['Playfair Display', 'Georgia', 'serif'],
       },
     },
   },
