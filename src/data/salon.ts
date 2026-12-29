@@ -156,6 +156,7 @@ export const services = [
     ],
   },
 ];
+
 export const marqueeItems = [
   'Precyzyjne cięcia',
   'Koloryzacje & Airtouch',
@@ -163,4 +164,55 @@ export const marqueeItems = [
   'Pielęgnacja i zabiegi prostujące',
   '5.0 / 5.0 · 1597 opinii na Booksy',
   'Grunwaldzka 52, Poznań',
+];
+
+export const reviews = [
+  {
+    author: 'Agata',
+    rating: 5,
+    date: '28 gru 2026',
+    service: 'Strzyżenie damskie włosy bardzo długie / gęste',
+    staff: 'Marina',
+    text: 'Pani Marina nie tylko dobrze obcięła mi włosy. Przeprowadziła dokładny wywiad, wypytała o moje oczekiwania, ale też o to, w jaki sposób dbam o włosy i jakich kosmetyków używam. Przez cały czas przekazywała mi wskazówki pielęgnacyjne i pokazywała, jak układać oraz suszyć włosy, aby osiągnąć dany efekt. Poza całą profesjonalną otoczką była przede wszystkim sympatyczna i wprowadzała swobodną atmosferę.',
+  },
+  {
+    author: 'Klaudia',
+    rating: 5,
+    date: '19 gru 2026',
+    service: 'Strzyżenie damskie włosy bardzo długie / gęste',
+    staff: 'Marina',
+    text: 'Marina kolejny raz świetnie dobrała rodzaj cięcia i sprzedała kilka cennych wskazówek pielęgnacyjnych :) Polecam!',
+  },
+  {
+    author: 'Agata',
+    rating: 5,
+    date: '18 gru 2026',
+    service: 'Strzyżenie damskie włosy długie',
+    staff: 'Marina',
+    text: 'Tutaj strzyżenie to coś więcej niż zmiana fryzury. Czas pełen relaksu i lekkość po wizycie. Zawsze można usłyszeć dodatkową poradę włosową — na plus!',
+  },
+  {
+    author: 'Marta',
+    rating: 5,
+    date: '14 gru 2026',
+    service: 'Refleksy i strzyżenie włosy długie',
+    staff: 'Łukasz',
+    text: 'Jestem absolutnie zachwycona! Cięcie i kolor przeszły moje najśmielsze oczekiwania. Wszystko idealnie dopracowane, dokładnie tak, jak chciałam. W końcu mam fryzurę, w której czuję się naprawdę świetnie!',
+  },
+  {
+    author: 'Anna',
+    rating: 5,
+    date: '13 gru 2026',
+    service: 'Strzyżenie damskie włosy bardzo długie / gęste',
+    staff: 'Łukasz',
+    text: 'Super udało się ustalić, co robimy na włosach. Efekt przerósł moje oczekiwania, nie spodziewałam się, że mogę mieć taką objętość. Łukasz pokazał mi, jak układać włosy w domu, dzięki temu po pierwszym myciu nie było rozczarowania.',
+  },
+  {
+    author: 'Justyna',
+    rating: 5,
+    date: '12 gru 2026',
+    service: 'Strzyżenie damskie włosy bardzo długie / gęste',
+    staff: 'Łukasz',
+    text: 'Jak zawsze genialnie. Nie miałam żadnego konkretnego pomysłu na tę wizytę, a wyszłam zachwycona. Danie wolnej ręki Łukaszowi to najlepsza decyzja.',
+  },
 ];
