@@ -35,7 +35,7 @@ export const bento = {
     title: 'Koloryzacje i rozjaśnianie',
     description:
       'Od naturalnych refleksów, przez Airtouch i Front Blond, po pełne dekoloryzacje z ochroną Olaplex.',
-    image: '/hero.jpg',
+    image: '/hero.jpg.png',
   },
   hairSpa: {
     title: 'Pielęgnacja i zabiegi prostujące',
@@ -73,16 +73,16 @@ export const team = [
 
 export const serviceCategories = [
   {
-    category: 'Modelowanie',
-    items: [
+    name: 'Modelowanie',
+    services: [
       { name: 'Modelowanie włosów', duration: '1g', price: '100 zł+' },
       { name: 'Modelowanie - fale', duration: '1g', price: '150 zł+' },
       { name: 'Upięcia włosów', duration: '1g 30min', price: '250 zł+' },
     ],
   },
   {
-    category: 'Strzyżenia — Łukasz',
-    items: [
+    name: 'Strzyżenia — Łukasz',
+    services: [
       { name: 'Strzyżenie grzywki', duration: '30min', price: '50 zł' },
       { name: 'Strzyżenie brody', duration: '30min', price: '50 zł+' },
       { name: 'Strzyżenie męskie', duration: '1g', price: '110 zł+' },
@@ -95,8 +95,8 @@ export const serviceCategories = [
     ],
   },
   {
-    category: 'Koloryzacja — Łukasz',
-    items: [
+    name: 'Koloryzacja — Łukasz',
+    services: [
       { name: 'Konsultacja', duration: '20min', price: '50 zł' },
       { name: 'Olaplex', duration: '20min', price: '100 zł+' },
       { name: 'Tonowanie', duration: '1g 30min', price: '300 zł+' },
@@ -114,8 +114,8 @@ export const serviceCategories = [
     ],
   },
   {
-    category: 'Pielęgnacja i zabiegi prostujące',
-    items: [
+    name: 'Pielęgnacja i zabiegi prostujące',
+    services: [
       { name: 'Pielęgnacja (dodatek do koloryzacji)', duration: '1g', price: '100 zł+' },
       { name: 'Pielęgnacja włosów (z modelowaniem)', duration: '1g 30min', price: '200 zł+' },
       { name: 'Botoks na zimno (średnie / długie / b. długie)', duration: '2g–3g', price: '300–400 zł' },
@@ -125,8 +125,8 @@ export const serviceCategories = [
     ],
   },
   {
-    category: 'Marina',
-    items: [
+    name: 'Marina',
+    services: [
       { name: 'Olaplex', duration: '30min', price: '100 zł+' },
       { name: 'Modelowanie fale', duration: '1g', price: '150 zł' },
       { name: 'Upięcie włosów', duration: '1g 30min', price: '250 zł+' },
@@ -141,8 +141,8 @@ export const serviceCategories = [
     ],
   },
   {
-    category: 'Jagoda',
-    items: [
+    name: 'Jagoda',
+    services: [
       { name: 'Strzyżenie dziecięce (męskie / damskie do lat 8)', duration: '1g', price: '70–90 zł+' },
       { name: 'Strzyżenie męskie maszynką', duration: '5min', price: '70 zł+' },
       { name: 'Strzyżenie męskie / dłuższe', duration: '1g', price: '100–130 zł+' },
@@ -156,8 +156,6 @@ export const serviceCategories = [
     ],
   },
 ];
-
-export const services = serviceCategories;
 
 export const marqueeItems = [
   'Precyzyjne cięcia',
@@ -218,6 +216,7 @@ export const reviews = [
     text: 'Jak zawsze genialnie. Nie miałam żadnego konkretnego pomysłu na tę wizytę, a wyszłam zachwycona. Danie wolnej ręki Łukaszowi to najlepsza decyzja.',
   },
 ];
+
 export const faq = [
   {
     q: 'Jak mogę zarezerwować wizytę?',
