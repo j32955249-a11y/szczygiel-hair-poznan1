@@ -133,7 +133,7 @@ export default function Contact() {
               <span className="flex items-center gap-3">
                 <Instagram className="h-5 w-5 text-cream" />
                 <span className="font-serif text-lg text-cream">
-                  @hairhouse_poznan
+                  @szczygiel_hair
                 </span>
               </span>
               <ArrowUpRight className="h-5 w-5 text-cream/60 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-cream" />
@@ -142,10 +142,11 @@ export default function Contact() {
         </motion.div>
 
         <div className="mt-16 flex flex-col items-center justify-between gap-4 border-t border-cream/10 pt-8 text-xs text-cream/50 sm:flex-row">
-          <p>© {new Date().getFullYear()} Hair House Poznań. Wszelkie prawa zastrzeżone.</p>
-          <p>ul. Jana Matejki 48/49, 60-767 Poznań · Łazarz / Grunwald</p>
+          <p>© {new Date().getFullYear()} Szczygieł Hair. Wszelkie prawa zastrzeżone.</p>
+          <p>{address} · Grunwald</p>
         </div>
       </div>
     </section>
   );
 }
+
