@@ -71,7 +71,7 @@ export const team = [
   },
 ];
 
-export const services = [
+export const serviceCategories = [
   {
     category: 'Modelowanie',
     items: [
@@ -156,6 +156,8 @@ export const services = [
     ],
   },
 ];
+
+export const services = serviceCategories;
 
 export const marqueeItems = [
   'Precyzyjne cięcia',
