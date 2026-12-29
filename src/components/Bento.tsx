@@ -14,7 +14,7 @@ export default function Bento() {
     <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-28">
       <motion.div {...fadeUp} className="mb-12 max-w-2xl">
         <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-olive">
-          Dlaczego Hair House?
+          Dlaczego Szczygieł Hair?
         </p>
         <h2 className="font-serif text-3xl leading-tight sm:text-4xl md:text-5xl">
           Butikowe podejście do każdego rodzaju włosów
