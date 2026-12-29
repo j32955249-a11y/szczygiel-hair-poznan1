@@ -219,23 +219,28 @@ export const reviews = [
 
 export const faq = [
   {
-    q: 'Jak mogę zarezerwować wizytę?',
-    a: 'Najwygodniej i najszybciej zarezerwujesz termin online przez nasz profil na platformie Booksy lub telefonicznie pod numerem 793 741 000.',
+    question: 'Jak mogę zarezerwować wizytę?',
+    answer:
+      'Najwygodniej i najszybciej zarezerwujesz termin online przez nasz profil na platformie Booksy lub telefonicznie pod numerem 793 741 000.',
   },
   {
-    q: 'Czy w pobliżu salonu jest parking?',
-    a: 'Tak, dla naszych klientek i klientów dostępny jest parking w okolicy ul. Grunwaldzkiej 52.',
+    question: 'Czy w pobliżu salonu jest parking?',
+    answer:
+      'Tak, dla naszych klientek i klientów dostępny jest parking w okolicy ul. Grunwaldzkiej 52.',
   },
   {
-    q: 'Czy mogę zapłacić kartą?',
-    a: 'Tak, akceptujemy płatności kartą oraz BLIK-iem.',
+    question: 'Czy mogę zapłacić kartą?',
+    answer:
+      'Tak, akceptujemy płatności kartą oraz BLIK-iem.',
   },
   {
-    q: 'Czy salon jest przyjazny dla dzieci i zwierząt?',
-    a: 'Tak, oferujemy strzyżenia dziecięce, a do salonu można przyjść z pupilem.',
+    question: 'Czy salon jest przyjazny dla dzieci i zwierząt?',
+    answer:
+      'Tak, oferujemy strzyżenia dziecięce, a do salonu można przyjść z pupilem.',
   },
   {
-    q: 'Ile trwa wizyta na koloryzację lub Airtouch?',
-    a: 'W zależności od długości i gęstości włosów koloryzacja trwa od 2 do 3,5 godziny, a dekoloryzacja od 4 do 6 godzin.',
+    question: 'Ile trwa wizyta na koloryzację lub Airtouch?',
+    answer:
+      'W zależności od długości i gęstości włosów koloryzacja trwa od 2 do 3,5 godziny, a dekoloryzacja od 4 do 6 godzin.',
   },
 ];
