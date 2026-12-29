@@ -156,3 +156,11 @@ export const services = [
     ],
   },
 ];
+export const marqueeItems = [
+  'Precyzyjne cięcia',
+  'Koloryzacje & Airtouch',
+  'Dekoloryzacje & Olaplex',
+  'Pielęgnacja i zabiegi prostujące',
+  '5.0 / 5.0 · 1597 opinii na Booksy',
+  'Grunwaldzka 52, Poznań',
+];
