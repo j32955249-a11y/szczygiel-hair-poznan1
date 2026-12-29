@@ -4,14 +4,18 @@ export default {
   theme: {
     extend: {
       colors: {
-        cream: '#FAF9F6',     // czysta, ciepła biel (tło strony)
-        sand: '#EAE4D7',      // beż ze ścian (sekcje alternatywne / karty)
-        espresso: '#161616',  // matowa czerń / antracyt (sufit, fotele, tekst)
-        olive: '#3B523B',     // elegancka zieleń roślinna (akcenty, hover, ikony)
+        cream: '#FAF9F6',     // czysta, ciepła biel (podłoga i lampy)
+        espresso: '#161616',  // matowa czerń / antracyt (sufit, fotele, ramy luster)
+        olive: {
+          DEFAULT: '#3B523B', // głęboka zieleń roślinna (akcenty, ikony, aktywne stany)
+          dark: '#283A28',    // ciemniejsza zieleń (hover)
+          light: '#5A755A',   // jaśniejsza zieleń (subtelne detale)
+        },
+        linen: '#EAE4D7',     // ciepły beż ze ścian (sekcje alternatywne / karty)
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
-        serif: ['Playfair Display', 'Georgia', 'serif'],
+        serif: ['"DM Serif Display"', 'Georgia', 'serif'],
+        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
       },
     },
   },
