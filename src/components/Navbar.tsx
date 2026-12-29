@@ -35,7 +35,7 @@ export default function Navbar() {
             scrolled ? 'text-espresso' : 'text-cream'
           }`}
         >
-          HAIR&nbsp;HOUSE
+          SZCZYGIEŁ&nbsp;HAIR
         </a>
 
         <div className="hidden md:flex items-center gap-8">
