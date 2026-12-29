@@ -53,24 +53,26 @@ export const bento = {
 export const team = [
   {
     name: 'Łukasz',
+    initials: 'Ł',
     role: 'Strzyżenia & Koloryzacja',
     description:
       'Precyzyjne strzyżenia damskie i męskie, konsultacje oraz zaawansowane koloryzacje i dekoloryzacje.',
   },
   {
     name: 'Marina',
+    initials: 'M',
     role: 'Stylistka fryzur & Kolorystka',
     description:
       'Modelowanie, upięcia, strzyżenia damskie oraz techniki Airtouch, refleksy i Front Blond.',
   },
   {
     name: 'Jagoda',
+    initials: 'J',
     role: 'Stylistka fryzur',
     description:
       'Strzyżenia damskie, męskie i dziecięce, modelowanie, koloryzacje jednolite i refleksy.',
   },
 ];
-
 export const serviceCategories = [
   {
     name: 'Modelowanie',
